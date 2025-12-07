@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LoginNavigationApp</string>
+    <string name="login_page">Login Page</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="login">Login</string>
+    <string name="welcome">Welcome, %1$s!</string>
+    <string name="logout">Logout</string>
+    <string name="fill_all_fields">Please fill all fields.</string>
+</resources>
+
+
